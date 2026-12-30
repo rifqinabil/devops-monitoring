@@ -48,7 +48,7 @@
         "kind": "Panel",
         "spec": {
           "id": 1,
-          "title": "New panel",
+          "title": "Service Availability",
           "description": "",
           "links": [],
           "data": {
@@ -247,7 +247,7 @@
         "kind": "Panel",
         "spec": {
           "id": 4,
-          "title": "Memory Usage",
+          "title": "Container Memory Usage",
           "description": "",
           "links": [],
           "data": {
@@ -362,7 +362,7 @@
         "kind": "Panel",
         "spec": {
           "id": 5,
-          "title": "Network Traffic",
+          "title": "Network Receive",
           "description": "",
           "links": [],
           "data": {
